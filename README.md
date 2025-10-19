@@ -1,17 +1,17 @@
 This code creates a desktop GUI application for converting font files to MSDF (Multi-Channel Signed Distance Field) font atlases. Here's what it does:
 
-**Overview**
+## **Overview**
 The application provides a user-friendly interface to convert TrueType (.ttf), OpenType (.otf), and WOFF (.woff) font files into MSDF textures with corresponding font descriptor files (XML/FNT or JSON format).
 
-**Key Features**
-**1. Font Selection & Processing**
+## **Key Features**
+# **1. Font Selection & Processing**
 Supports multiple font formats (TTF, OTF, WOFF)
 
 Extracts character sets automatically from font files
 
 Converts fonts to MSDF format using the msdf-bmfont command-line tool
 
-**2. Conversion Parameters**
+# **2. Conversion Parameters**
 Font Size: Controls the size of characters in the texture (12-200px)
 
 Texture Size: Output texture dimensions (512x512 to 4096x4096)
@@ -22,14 +22,14 @@ Texture Padding: Space between characters in the texture (1-20px)
 
 Output Format: Choice between JSON or XML (FNT) descriptor files
 
-**3. Character Set Management**
+# **3. Character Set Management**
 Preset character sets: ASCII, Extended ASCII, or Full Character Set
 
 Custom character input: Manual specification of characters to include
 
 Auto-extraction: Extracts all available characters from the font file
 
-**4. User Experience**
+# **4. User Experience**
 Progress indication with animated progress bar
 
 Automatic output folder creation (default: Documents/FontOutput)
@@ -57,7 +57,7 @@ Anti-aliasing for better text quality
 
 Commonly used in game development and graphics applications
 
-**Dependencies**
+# **Dependencies**
 tkinter - GUI framework
 
 fontTools - Font character extraction
